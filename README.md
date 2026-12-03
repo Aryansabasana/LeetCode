@@ -86,6 +86,7 @@
 | [0443-string-compression](https://github.com/Aryansabasana/LeetCode/tree/main/0443-string-compression/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Aryansabasana/LeetCode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aryansabasana/LeetCode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
+| [1544-make-the-string-great](https://github.com/Aryansabasana/LeetCode/tree/main/1544-make-the-string-great/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Aryansabasana/LeetCode/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Aryansabasana/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Aryansabasana/LeetCode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
@@ -142,6 +143,7 @@
 | [0682-baseball-game](https://github.com/Aryansabasana/LeetCode/tree/main/0682-baseball-game/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/Aryansabasana/LeetCode/tree/main/0946-validate-stack-sequences/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Aryansabasana/LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [1544-make-the-string-great](https://github.com/Aryansabasana/LeetCode/tree/main/1544-make-the-string-great/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Aryansabasana/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/Aryansabasana/LeetCode/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Binary Search
