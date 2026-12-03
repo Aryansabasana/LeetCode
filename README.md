@@ -152,6 +152,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aryansabasana/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0069-sqrtx](https://github.com/Aryansabasana/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Aryansabasana/LeetCode/tree/main/0367-valid-perfect-square/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/Aryansabasana/LeetCode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0441-arranging-coins](https://github.com/Aryansabasana/LeetCode/tree/main/0441-arranging-coins/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/Aryansabasana/LeetCode/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 ## Recursion
@@ -308,4 +309,8 @@
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Aryansabasana/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Aryansabasana/LeetCode/tree/main/0142-linked-list-cycle-ii/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Aryansabasana/LeetCode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 <!---LeetCode Topics End-->
