@@ -31,6 +31,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Aryansabasana/LeetCode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Aryansabasana/LeetCode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Aryansabasana/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryansabasana/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Aryansabasana/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Aryansabasana/LeetCode/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Aryansabasana/LeetCode/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
@@ -202,6 +203,7 @@
 | [0048-rotate-image](https://github.com/Aryansabasana/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Aryansabasana/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/Aryansabasana/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryansabasana/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,6 +229,7 @@
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Aryansabasana/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
 | [1025-divisor-game](https://github.com/Aryansabasana/LeetCode/tree/main/1025-divisor-game/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryansabasana/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
