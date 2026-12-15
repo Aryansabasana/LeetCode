@@ -6,7 +6,7 @@ public:
         g[v].push_back(u);
     }
 
-    bool bfs(vector<list<int>> g, int source, int destination) {
+    bool bfs(vector<list<int>> &g, int source, int destination) {
         vector<bool> arr(g.size(), false);
 
         queue<int> q;
